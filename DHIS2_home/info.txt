@@ -1,0 +1,6 @@
+Backup da base de dados
+docker exec dhis2-db pg_dump -U dhis dhis2 > backup.sql
+
+Logs da base de dados:
+docker logs -f dhis2-postgres
+
